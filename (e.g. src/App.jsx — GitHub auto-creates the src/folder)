@@ -1,0 +1,7 @@
+agent-forge/
+├── index.html          ← paste index.html
+├── package.json        ← paste package.json
+├── vite.config.js      ← paste vite.config.js
+└── src/
+    ├── main.jsx        ← paste main.jsx
+    └── App.jsx         ← paste your multi-agent-full.jsx code here
